@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRONFIT | Produtos</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header class="navbar">
+    <h1 class="logo"><i class="fa-solid fa-dumbbell"></i> IRONFIT</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="produtos.html" class="active">Produtos</a>
+      <a href="carrinho.html">
+        <i class="fa-solid fa-cart-shopping"></i> Carrinho
+        <span id="cart-count" class="cart-count">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Gerenciar Produtos</h2>
+
+    <form id="product-form">
+      <input type="text" id="nome" placeholder="Nome do produto" required>
+      <input type="text" id="descricao" placeholder="Descrição" required>
+      <input type="number" id="preco" placeholder="Preço (R$)" step="0.01" required>
+      <input type="url" id="imagem" placeholder="URL da imagem (opcional)">
+      <button type="submit" class="btn-primary"><i class="fa-solid fa-plus"></i> Adicionar</button>
+    </form>
+
+    <div id="lista-produtos" class="product-list"></div>
+  </main>
+
+  <footer>
+    <p>© 2025 IRONFIT. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+
+  <!-- Mensagem de adicionado ao carrinho -->
+<div id="mensagemCarrinho" class="mensagem-compra hide"></div>
+
+</body>
+</html>

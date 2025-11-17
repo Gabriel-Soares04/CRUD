@@ -1,0 +1,231 @@
+:root {
+  --primary: #ff1f1f;
+  --bg: #0f0f0f;
+  --card: #1a1a1a;
+  --text: #f2f2f2;
+  --radius: 12px;
+  --shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  background: #111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: var(--shadow);
+}
+
+.navbar .logo {
+  color: var(--primary);
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.navbar nav a {
+  color: var(--text);
+  margin-left: 1rem;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+  color: var(--primary);
+}
+
+.hero {
+  flex: 1;
+  background: url("https://images.unsplash.com/photo-1594737625785-cf18f47a3e9f?auto=format&fit=crop&w=1350&q=80")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.hero-content h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+}
+
+.btn-primary {
+  background: var(--primary);
+  border: none;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  background: #e21818;
+}
+
+.container {
+  flex: 1;
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+form input {
+  flex: 1 1 200px;
+  padding: 0.7rem;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--text);
+}
+
+/* ===== LISTA DE PRODUTOS (index e carrinho) ===== */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Cards genéricos */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.02);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.product-card h3 {
+  color: var(--primary);
+  margin: 0.5rem 1rem 0 1rem;
+  font-size: 1.1rem;
+}
+
+.product-card p {
+  font-size: 0.9rem;
+  margin: 0.3rem 1rem;
+}
+
+.product-card .preco {
+  font-weight: bold;
+  margin: 0.3rem 1rem 0.5rem 1rem;
+}
+
+.product-card .actions {
+  margin-top: auto;
+  padding: 0.5rem 1rem 1rem 1rem;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.product-card .actions button {
+  background: none;
+  border: none;
+  color: var(--text);
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1.1rem;
+}
+
+.product-card .actions button:hover {
+  color: var(--primary);
+}
+
+/* ===== CARRINHO (produtos lado a lado) ===== */
+#listaCarrinho {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.total {
+  text-align: right;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #111;
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-top: auto;
+}
+
+.mensagem-compra {
+  position: fixed;
+  top: 80px; /* logo abaixo do header */
+  right: 20px;
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius);
+  background-color: var(--primary);
+  color: var(--text);
+  font-weight: bold;
+  text-align: center;
+  box-shadow: var(--shadow);
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.4s ease;
+  z-index: 9999;
+}
+
+.mensagem-compra.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mensagem-compra.hide {
+  opacity: 0;
+  transform: translateY(-20px);
+}

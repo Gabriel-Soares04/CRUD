@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compra Finalizada | IRONFIT</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script src="https://kit.fontawesome.com/a2e0c6ad54.js" crossorigin="anonymous"></script>
+
+  <style>
+    .finalizado-container {
+      max-width: 600px;
+      margin: 5rem auto;
+      background: var(--card);
+      padding: 2.5rem;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      text-align: center;
+      animation: fadeIn 0.6s ease;
+    }
+
+    .finalizado-container i {
+      font-size: 4rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+
+    .finalizado-container h1 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+
+    .finalizado-container p {
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+      color: var(--text);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="navbar">
+    <div class="logo">IRONFIT</div>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="carrinho.html">Carrinho</a>
+    </nav>
+  </div>
+
+  <div class="finalizado-container">
+    <i class="fa-solid fa-circle-check"></i>
+    <h1>Compra Finalizada!</h1>
+       Seu pedido foi processado com sucesso. 💪</p>
+
+    <a href="produtos.html" class="btn-primary">Continuar Comprando</a>
+  </div>
+
+  <footer>
+    © 2025 IRONFIT - Todos os direitos reservados
+  </footer>
+
+
+</body>
+</html>
